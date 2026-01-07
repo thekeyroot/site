@@ -1,0 +1,39 @@
+site_name: Key Root
+copyright: Copyright &copy; 2025 Key Root
+theme:
+  features:
+    - navigation.footer
+    - content.code.copy
+    - content.code.select
+  font:
+    text: Space Grotesk
+    code: JetBrains Mono
+  name: material
+  logo: logo.svg
+  favicon: logo.svg
+  palette:
+    scheme: slate
+    primary: teal
+    accent: yellow
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/brands/youtube
+      name: YouTube
+      link: https://www.youtube.com/@key-root
+    - icon: fontawesome/brands/instagram
+      name: Instagram
+      link: https://www.instagram.com/_key.root
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  
